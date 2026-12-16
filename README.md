@@ -1,4 +1,26 @@
-# NOS MUEVE — Versión 2 / relato cronológico
+# NOS MUEVE · Una historia en construcción
+
+Proyecto narrativo personal con una experiencia web basada en capítulos y reflexiones sobre la reconstrucción y el cambio.
+
+**Estado:** sitio estático en evolución. Las contribuciones son voluntarias e independientes de los productos de CayeLab. No se certifican campañas ni importes mediante este README.
+
+## Experiencia
+
+- Narración organizada en capítulos.
+- Navegación visual y presentación adaptable a distintos dispositivos.
+- Reflexiones opcionales y opciones de compartir.
+
+## Privacidad
+
+Respetar la procedencia y el consentimiento de las imágenes. No incorporar información de terceros ni datos personales nuevos sin autorización. La eliminación de metadatos de archivos actuales no garantiza su ausencia en versiones históricas.
+
+## Mantenimiento
+
+HTML, CSS y JavaScript. Consultar las notas técnicas originales para mantener las rutas de archivos y la compatibilidad del sitio. Verificar el destino de cualquier despliegue antes de modificarlo.
+
+Diseño web acreditado a [CayeLab](https://github.com/caye2404).
+
+## Documentación técnica histórica
 
 Sitio estático (HTML, CSS, JavaScript) preparado para la cuenta de GitHub `caye2404/todo-vuelve` y el Worker `nosmueve.benitez-lencina.workers.dev`. No es NÚCLEO ni CayeLab.
 
